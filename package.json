@@ -1,0 +1,12 @@
+{
+  "name": "familystories-avatars",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "Vedad Taranin",
+  "homepage": "https://familystories.love",
+  "exports": {".":"./index.js","./frames":"./frames.js"},
+  "scripts": {"test":"node --test test.js","build":"node art/build.js"},
+  "dependencies": {"@dicebear/core":"10.7.0"}
+}
