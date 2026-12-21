@@ -10,6 +10,14 @@ When a family builds a tree, there may be no photo of a grandparent. A familiar 
 
 I built this extension of [Pablo Stanley’s Open Peeps](https://www.openpeeps.com/) using [DiceBear](https://www.dicebear.com/styles/open-peeps/). It adds **54 hairstyles and head coverings, 29 eyewear designs and 19 beards** to the original collection. Hair and beard colors are independent.
 
+## Inside the FamilyStories app
+
+Start with a hairstyle you recognize, then try different colors, glasses and expressions until the portrait feels like you. The dice button gives you a new starting point.
+
+<img src="preview/avatar-builder.png" width="320" alt="FamilyStories on iPhone, in German. Step one of six shows the portrait preview, a dice button, seven hair colors and a grid of hairstyles." />
+
+The [FamilyStories](https://familystories.love) app supplies the editor shown here. The library supplies the SVG portraits and frames. To build a similar picker, keep the current choices in one object. Render each thumbnail with `portrait({ ...choices, hairstyle, size: 96 })`. When someone picks a style, update `choices.hairstyle` and call `portrait(choices)` for the large preview.
+
 ## Render your first portrait
 
 Use Node.js 22.12 or newer and an ES module. Install directly from GitHub.
