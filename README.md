@@ -14,7 +14,7 @@ I built this extension of [Pablo Stanley’s Open Peeps](https://www.openpeeps.c
 
 Start with a hairstyle you recognize, then try different colors, glasses and expressions until the portrait feels like you. The dice button gives you a new starting point.
 
-<img src="preview/avatar-builder.png" width="320" alt="FamilyStories on iPhone, in German. Step one of six shows the portrait preview, a dice button, seven hair colors and a grid of hairstyles." />
+<img src="preview/avatar-builder.png" width="320" alt="Create your avatar in FamilyStories on iPhone. The first of six steps shows a portrait preview, a Shuffle button, seven hair colors and a grid of hairstyles." />
 
 The [FamilyStories](https://familystories.love) app supplies the editor shown here. The library supplies the SVG portraits and frames. To build a similar picker, keep the current choices in one object. Render each thumbnail with `portrait({ ...choices, hairstyle, size: 96 })`. When someone picks a style, update `choices.hairstyle` and call `portrait(choices)` for the large preview.
 
