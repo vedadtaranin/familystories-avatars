@@ -2,6 +2,8 @@
 
 Illustrated SVG portraits for every generation. Choose a hairstyle, expression, glasses, beard and frame. Render the result locally in JavaScript, with no photo, API key or network request.
 
+**[Explore the portraits](https://familystories.love/avatars)** · [Figma Community](https://www.figma.com/community/file/1716650368594681405) · [Installation](#render-your-first-portrait) · [Licenses](LICENSE)
+
 ![Six examples including a silver bun with cat-eye glasses, short waves, a flat cap with a grey beard, a bob, afro puffs and a hijab](preview/portraits.png)
 
 I’m [Vedad Taranin](https://github.com/vedadtaranin), founder of [FamilyStories](https://familystories.love). FamilyStories is a private app where families use guided questions to record life stories in their own voices, write down memories, add photos and turn the stories into a book.
